@@ -1,7 +1,7 @@
 {
-    "version":  "3.5.5",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.5.5/KeXu-3.5.5.exe",
-    "sha256":  "ad685fa342888e181bdcc4740ac3ca5750b45de2e3c06909af37aa0a8748c6c7",
-    "notes":  "课序 3.5.5 更新",
+    "version":  "3.5.6",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.5.6/KeXu-3.5.6.exe",
+    "sha256":  "baf9c735cfabf7854039b3a334041142addd1866c2e7841c58c4b044a35d245a",
+    "notes":  "课序 3.5.6 更新",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
