@@ -1,7 +1,7 @@
 {
-    "version":  "3.5.8",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.5.8/KeXu-3.5.8.exe",
-    "sha256":  "70a350171568cddf4743dd669210fabc541fc91830d32f9644a34bea3a364aa5",
-    "notes":  "监考页输入监考人后，导出监考表可选择导出“我的监考表”或“监考人监考表”。",
+    "version":  "3.5.9",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.5.9/KeXu-3.5.9.exe",
+    "sha256":  "9a639413fb74030cb499a596a0756fa5f64c9c89f24e428509c3c6480e3cf30c",
+    "notes":  "修复监考表导入：识别“考试教室”等考场列，正确导入考场信息。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
