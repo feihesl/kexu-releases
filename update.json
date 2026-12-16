@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.0",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.0/KeXu-3.6.0.exe",
-    "sha256":  "15687639b4b352f3cbdf1423d8e3337bbaf09eace06d07502771a63939c21460",
-    "notes":  "监考筛选随监考人输入联动；导出监考表改为“监考+课程”双工作表，支持我的监考表和监考人监考表。",
+    "version":  "3.6.1",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.1/KeXu-3.6.1.exe",
+    "sha256":  "cb5b790ae57c57dd0b10ee9507fa5bab2e62b03c918493f8716c8624784df45d",
+    "notes":  "课序 3.6.1 更新",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
