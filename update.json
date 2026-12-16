@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.9",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.9/KeXu-3.6.9.exe",
-    "sha256":  "b26cc91b0f93978533f3fd7cb362735665e6dffd22eefe7a3d92e088d199a5d3",
-    "notes":  "选中监考人导出时，第三张“工作量统计”只显示该监考人；新增“导出所有人的监考表”，包含“监考表”和“工作量”两张表。",
+    "version":  "3.6.10",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.10/KeXu-3.6.10.exe",
+    "sha256":  "57350c5a9f343004f1edbfaa3555f32fc1ca3f69359d12ed27a3c3ad97078932",
+    "notes":  "监考人未填写时，导出监考表也显示两个选项：导出我的监考表、导出所有人的监考表。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
