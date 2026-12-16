@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.7",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.7/KeXu-3.6.7.exe",
-    "sha256":  "1d65066a8e37b6110e1404a71b6cfd58a3664de011e72fd09c970deded70289d",
-    "notes":  "课序 3.6.7 更新",
+    "version":  "3.6.8",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.8/KeXu-3.6.8.exe",
+    "sha256":  "baf6ec97bc35ee8d6617beba754047b98b18dad5cbae5cdc9eca33fdf5b765e3",
+    "notes":  "监考表导出增加第三张“工作量统计”工作表，按监考人统计总监考数、课程数、监考时间和监考工作量。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
