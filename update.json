@@ -1,7 +1,7 @@
 {
-    "version":  "3.5.9",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.5.9/KeXu-3.5.9.exe",
-    "sha256":  "9a639413fb74030cb499a596a0756fa5f64c9c89f24e428509c3c6480e3cf30c",
-    "notes":  "修复监考表导入：识别“考试教室”等考场列，正确导入考场信息。",
+    "version":  "3.6.0",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.0/KeXu-3.6.0.exe",
+    "sha256":  "15687639b4b352f3cbdf1423d8e3337bbaf09eace06d07502771a63939c21460",
+    "notes":  "监考筛选随监考人输入联动；导出监考表改为“监考+课程”双工作表，支持我的监考表和监考人监考表。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
