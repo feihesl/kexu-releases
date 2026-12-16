@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.5",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.5/KeXu-3.6.5.exe",
-    "sha256":  "59f60fd5bf19f1f55e5d86d202ad559e937c459cdbf176465e214e1cb7616531",
-    "notes":  "课序 3.6.5 更新",
+    "version":  "3.6.6",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.6/KeXu-3.6.6.exe",
+    "sha256":  "d1af6e3a3cfe3825f7e1048f494d7e80994c8f1ff4a6521d4a88f6da840b20f9",
+    "notes":  "监考时长改为每场四舍五入到整十分钟后汇总，只统计主监考和副监考；监考设置中的选项改名为“监考时间四舍五入”。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
