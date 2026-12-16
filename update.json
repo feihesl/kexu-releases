@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.4",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.4/KeXu-3.6.4.exe",
-    "sha256":  "fdba23eb945905e7e6801858839bb0e0df5c71e5d696f45e06fea9cb332bfad9",
-    "notes":  "更新包内置监考表：升级后自动补齐缺失监考记录和考场信息，不覆盖已有修改。",
+    "version":  "3.6.5",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.5/KeXu-3.6.5.exe",
+    "sha256":  "59f60fd5bf19f1f55e5d86d202ad559e937c459cdbf176465e214e1cb7616531",
+    "notes":  "课序 3.6.5 更新",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
