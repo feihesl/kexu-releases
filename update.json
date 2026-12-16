@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.1",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.1/KeXu-3.6.1.exe",
-    "sha256":  "cb5b790ae57c57dd0b10ee9507fa5bab2e62b03c918493f8716c8624784df45d",
-    "notes":  "课序 3.6.1 更新",
+    "version":  "3.6.2",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.2/KeXu-3.6.2.exe",
+    "sha256":  "edc16a61b7592a1d0294486b91902d06944bd4320402c2ec8b41174415d84c64",
+    "notes":  "设置中新增“监考结束分钟逢 9 加 1 分钟”，用于监考时长和工作量计算；监考表本身时间不改变。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
