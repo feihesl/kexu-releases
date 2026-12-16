@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.3",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.3/KeXu-3.6.3.exe",
-    "sha256":  "d14cffd97cb604740f6a688f8c34c20b54f8edc82fdcff0c101ec925ea6bb4fc",
-    "notes":  "将“监考结束分钟逢 9 加 1 分钟”设置从主设置移到监考板块的监考设置中。",
+    "version":  "3.6.4",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.4/KeXu-3.6.4.exe",
+    "sha256":  "fdba23eb945905e7e6801858839bb0e0df5c71e5d696f45e06fea9cb332bfad9",
+    "notes":  "更新包内置监考表：升级后自动补齐缺失监考记录和考场信息，不覆盖已有修改。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
