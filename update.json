@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.10",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.10/KeXu-3.6.10.exe",
-    "sha256":  "57350c5a9f343004f1edbfaa3555f32fc1ca3f69359d12ed27a3c3ad97078932",
-    "notes":  "监考人未填写时，导出监考表也显示两个选项：导出我的监考表、导出所有人的监考表。",
+    "version":  "3.6.11",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.11/KeXu-3.6.11.exe",
+    "sha256":  "c8dd286b8e36473bfa9cb3bdc243ec413973c9a70614f236688fc245573e1993",
+    "notes":  "修复监考提醒被问候、签到等其他启动补发提醒覆盖的问题：监考提醒优先保留，其他提醒排队显示。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
