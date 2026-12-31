@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.13",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.13/KeXu-3.6.13.exe",
-    "sha256":  "0b36a2502679d926c5152bebd03bce7933d20b233032228c517749702acadc94",
-    "notes":  "大值班、监考、上课、待办的最后一次提醒改用专门的问候语，每类内置 5 种。",
+    "version":  "3.6.14",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.14/KeXu-3.6.14.exe",
+    "sha256":  "decef10ba96a8294823e826fc8c9e36d93edf010b9e8c0cd92b13dcb32b55cd5",
+    "notes":  "增加本学期最后一次课/监考/值班的专属问候；监考提醒区分主副监考与任课教师，分别使用不同问候语。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
