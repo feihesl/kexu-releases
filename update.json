@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.16",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.16/KeXu-3.6.16.exe",
-    "sha256":  "1e939d973a34f6578d45e72528c83ec8751a314c515a35453abdc1f08bdba504",
-    "notes":  "修复单周课程隐藏/缺失；支持单节课程半格显示、课表年月区间；统计增加值班/监考/待办并按用户和时间段筛选；监考与值班统计对象随输入切换。",
+    "version":  "3.6.17",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.17/KeXu-3.6.17.exe",
+    "sha256":  "e7c555be7e94e02906ed27df00de55957b3a1ddcdf6fd667be5cec151e516804",
+    "notes":  "删除统计页的值班/监考/待办统计卡片；优化监考人输入筛选，合并连续输入并简化姓名匹配，保持功能不变。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
