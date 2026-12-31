@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.14",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.14/KeXu-3.6.14.exe",
-    "sha256":  "decef10ba96a8294823e826fc8c9e36d93edf010b9e8c0cd92b13dcb32b55cd5",
-    "notes":  "增加本学期最后一次课/监考/值班的专属问候；监考提醒区分主副监考与任课教师，分别使用不同问候语。",
+    "version":  "3.6.16",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.16/KeXu-3.6.16.exe",
+    "sha256":  "1e939d973a34f6578d45e72528c83ec8751a314c515a35453abdc1f08bdba504",
+    "notes":  "修复单周课程隐藏/缺失；支持单节课程半格显示、课表年月区间；统计增加值班/监考/待办并按用户和时间段筛选；监考与值班统计对象随输入切换。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
