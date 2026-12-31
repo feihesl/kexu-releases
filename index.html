@@ -52,8 +52,8 @@
     <a class="btn primary" href="https://github.com/feihesl/kexu-releases/releases/latest/download/KeXu-win64.zip">下载 Windows 版</a>
     <a class="btn secondary" href="https://github.com/feihesl/kexu-releases/releases">查看所有版本</a>
   </div>
-  <div class="meta">最新版本：v<span id="version">3.6.16</span> · 安装包约 3 MB · 无需管理员权限</div>
-  <div class="meta">SHA-256：<code id="sha">1e939d973a34f6578d45e72528c83ec8751a314c515a35453abdc1f08bdba504</code></div>
+  <div class="meta">最新版本：v<span id="version">3.6.17</span> · 安装包约 3 MB · 无需管理员权限</div>
+  <div class="meta">SHA-256：<code id="sha">e7c555be7e94e02906ed27df00de55957b3a1ddcdf6fd667be5cec151e516804</code></div>
   <div class="meta">下载后可以和 <a href="update.json">update.json</a> 里的 sha256 比对，确认文件没被篡改。</div>
 
   <div class="grid">
@@ -98,7 +98,7 @@
   </footer>
 </main>
 <script>
-  fetch('update.json?v=3.6.16', { cache: 'no-store' })
+  fetch('update.json?v=3.6.17', { cache: 'no-store' })
     .then(function (response) { return response.ok ? response.json() : null; })
     .then(function (data) {
       if (!data) return;
