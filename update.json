@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.11",
-    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.11/KeXu-3.6.11.exe",
-    "sha256":  "c8dd286b8e36473bfa9cb3bdc243ec413973c9a70614f236688fc245573e1993",
-    "notes":  "修复监考提醒被问候、签到等其他启动补发提醒覆盖的问题：监考提醒优先保留，其他提醒排队显示。",
+    "version":  "3.6.13",
+    "url":  "https://github.com/feihesl/kexu-releases/releases/download/v3.6.13/KeXu-3.6.13.exe",
+    "sha256":  "0b36a2502679d926c5152bebd03bce7933d20b233032228c517749702acadc94",
+    "notes":  "大值班、监考、上课、待办的最后一次提醒改用专门的问候语，每类内置 5 种。",
     "page":  "https://feihesl.github.io/kexu-releases/"
 }
